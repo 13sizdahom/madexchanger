@@ -5,7 +5,7 @@ restricted / multi-network Madmail deployments.
 
 | Phase | Branch | Goal | Status |
 |-------|--------|------|--------|
-| **A** | `phase-a/harden-push-push` | Production-harden current **push–push** HTTP relay | in progress |
+| **A** | `phase-a/harden-push-push` | Production-harden current **push–push** HTTP relay | green (lab) |
 | **B** | `phase-b/routing-proxy-chain` | Routing rules, rewrite, outbound proxy, multi-hop docs + ops | planned |
 | **C** | `phase-c/pull-model` | Pull / “do you have mail?” (when upstream cannot push) | planned |
 | **D** | `phase-d/peer-discovery` | Peer directory / discovery feeds (not message relay) | planned |
